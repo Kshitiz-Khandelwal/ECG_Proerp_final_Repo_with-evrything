@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.nbconvert*
+
+# Large data files — do NOT commit these
+*.csv
+*.mat
+*.hea
+
+# Model artifacts — too large for git
+*.pkl
+*.pth
+*.h5
+*.pt
+
+# Logs and outputs
+logs/
+outputs/
+*.log
+session_results.csv
+predictions.csv
+validation_predictions.csv
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# PyTorch cache
+*.tmp
+
+# Scalogram image cache — very large
+scalograms/
+scalogram_cache/
